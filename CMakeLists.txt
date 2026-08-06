@@ -40,7 +40,7 @@ qt_add_qml_module(appev_simulator
         ui/VolumeSlider.qml
         ui/Temperature.qml
         ui/Seats.qml
-        ui/Settings.qml
+        ui/Mode.qml
         ui/CenterScreenMAP.qml
         ui/CenterScreenCAR.qml
         ui/CenterScreenMEDIA.qml

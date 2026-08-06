@@ -96,8 +96,8 @@ Window {
                     Seats {}
                 }
 
-                // SETTINGS
-                Settings {}
+                // MODE
+                Mode {}
             }
         }
     }
