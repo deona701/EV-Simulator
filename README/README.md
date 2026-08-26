@@ -35,3 +35,12 @@ AI was used during the planning phase to create a project framework. The framewo
 contain the code, but only provided a step by step structure for what to do during development.  
 All final implementation decisions, code integration, testing 
 and modifications were done by me.
+
+
+## License
+
+Copyright (c) 2026 @deona701. All rights reserved.
+
+This source code is proprietary and provided for viewing and evaluation only.
+Reuse, modification, distribution, and commercial use require written
+permission from the copyright holder.
