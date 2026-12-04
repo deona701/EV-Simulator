@@ -4,7 +4,7 @@ project(ev_simulator VERSION 0.1 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-set(CMAKE_PREFIX_PATH "/home/d701/Qt/6.11.1/gcc_64")
+set(CMAKE_PREFIX_PATH "/home/d701/Qt/6.12.0/gcc_64")
 find_package(Qt6 REQUIRED COMPONENTS Quick)
 
 find_package(Qt6 REQUIRED COMPONENTS
@@ -14,7 +14,7 @@ find_package(Qt6 REQUIRED COMPONENTS
     Multimedia
 )
 
-qt_standard_project_setup(REQUIRES 6.10)
+qt_standard_project_setup(REQUIRES 6.12)
 
 # Content of downloaded design from Figma to Qt or similar
 if (EXISTS "${CMAKE_CURRENT_LIST_DIR}/importedcontent/CMakeLists.txt")
@@ -45,24 +45,24 @@ qt_add_qml_module(appev_simulator
         ui/CenterScreenCAR.qml
         ui/CenterScreenMEDIA.qml
         ui/CenterButtons.qml
-        assets-car/TeslaModelS.qml
+        assets/car/TeslaModelS.qml
     SOURCES
         backend/vehiclesimulator.h
         backend/vehiclesimulator.cpp
     RESOURCES
-        assets-music/audioknap-industrial-516087.mp3
-        assets-music/mondamusic-synthwave-572999.mp3
-        assets-music/monume-cyberpunk-519219.mp3
-        assets-music/psychronic-interstellar-dance-520116.mp3
-        assets-music/turtlebeats-dark-synthwave-black-neon-251690.mp3
-        assets-music/turtlebeats-dark-synthwave-spectral-251688.mp3
-        assets-images/car-seat-svgrepo-com.svg
-        assets-car/car_assets.qrc
+        assets/music/audioknap-industrial-516087.mp3
+        assets/music/mondamusic-synthwave-572999.mp3
+        assets/music/monume-cyberpunk-519219.mp3
+        assets/music/psychronic-interstellar-dance-520116.mp3
+        assets/music/turtlebeats-dark-synthwave-black-neon-251690.mp3
+        assets/music/turtlebeats-dark-synthwave-spectral-251688.mp3
+        assets/images/car-seat-svgrepo-com.svg
+        assets/car/car_assets.qrc
 )
 
 # Compile the car assets into a standalone binary resource file (.rcc)
 qt_add_binary_resources(car_rcc
-    assets-car/car_assets.qrc
+    assets/car/car_assets.qrc
     DESTINATION ${CMAKE_CURRENT_BINARY_DIR}/car_assets.rcc
 )
 

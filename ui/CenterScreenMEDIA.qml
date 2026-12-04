@@ -8,12 +8,12 @@ Item {
     property int currentTrack: 0
     property real volume: 0.5
     property var playlist: [
-        { title: "Industrial", url: Qt.resolvedUrl("../assets-music/audioknap-industrial-516087.mp3") },
-        { title: "Synthwave", url: Qt.resolvedUrl("../assets-music/mondamusic-synthwave-572999.mp3") },
-        { title: "Cyberpunk", url: Qt.resolvedUrl("../assets-music/monume-cyberpunk-519219.mp3") },
-        { title: "Interstellar Dance", url: Qt.resolvedUrl("../assets-music/psychronic-interstellar-dance-520116.mp3") },
-        { title: "Dark Synthwave (Black Neon)", url: Qt.resolvedUrl("../assets-music/turtlebeats-dark-synthwave-black-neon-251690.mp3") },
-        { title: "Dark Synthwave (Spectral)", url: Qt.resolvedUrl("../assets-music/turtlebeats-dark-synthwave-spectral-251688.mp3") }
+        { title: "Industrial", url: Qt.resolvedUrl("../assets/music/audioknap-industrial-516087.mp3") },
+        { title: "Synthwave", url: Qt.resolvedUrl("../assets/music/mondamusic-synthwave-572999.mp3") },
+        { title: "Cyberpunk", url: Qt.resolvedUrl("../assets/music/monume-cyberpunk-519219.mp3") },
+        { title: "Interstellar Dance", url: Qt.resolvedUrl("../assets/music/psychronic-interstellar-dance-520116.mp3") },
+        { title: "Dark Synthwave (Black Neon)", url: Qt.resolvedUrl("../assets/music/turtlebeats-dark-synthwave-black-neon-251690.mp3") },
+        { title: "Dark Synthwave (Spectral)", url: Qt.resolvedUrl("../assets/music/turtlebeats-dark-synthwave-spectral-251688.mp3") }
     ]
 
     AudioOutput {

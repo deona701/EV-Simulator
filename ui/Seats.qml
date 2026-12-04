@@ -25,7 +25,7 @@ Rectangle {
         spacing: 4
 
         Image {
-            source: "../assets-images/car-seat-svgrepo-com.svg"
+            source: "../assets/images/car-seat-svgrepo-com.svg"
             width: 32
             height: 32
             fillMode: Image.PreserveAspectFit

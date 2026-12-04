@@ -1,6 +1,5 @@
 import QtQuick
 import QtQuick3D
-import "../assets-car"
 
 // CAR
 Item {
