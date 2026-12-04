@@ -24,8 +24,8 @@ endif()
 qt_add_executable(appev_simulator
     main.cpp
 )
-# Tell CMake to strip the "ui/" prefix inside the QML module registry
-set_source_files_properties(ui/Main.qml PROPERTIES
+# Tell CMake to strip the "qml/" prefix inside the QML module registry
+set_source_files_properties(qml/Main.qml PROPERTIES
     QT_RESOURCE_ALIAS "Main.qml"
 )
 
@@ -33,22 +33,22 @@ qt_add_qml_module(appev_simulator
     URI ev_simulator
     VERSION 1.0
     QML_FILES
-        ui/Main.qml
-        ui/SpeedCard.qml
-        ui/BatteryCard.qml
-        ui/CenterScreen.qml
-        ui/VolumeSlider.qml
-        ui/Temperature.qml
-        ui/Seats.qml
-        ui/Mode.qml
-        ui/CenterScreenMAP.qml
-        ui/CenterScreenCAR.qml
-        ui/CenterScreenMEDIA.qml
-        ui/CenterButtons.qml
+        qml/Main.qml
+        qml/SpeedCard.qml
+        qml/BatteryCard.qml
+        qml/CenterScreen.qml
+        qml/VolumeSlider.qml
+        qml/Temperature.qml
+        qml/Seats.qml
+        qml/Mode.qml
+        qml/CenterScreenMAP.qml
+        qml/CenterScreenCAR.qml
+        qml/CenterScreenMEDIA.qml
+        qml/CenterButtons.qml
         assets/car/TeslaModelS.qml
     SOURCES
-        backend/vehiclesimulator.h
-        backend/vehiclesimulator.cpp
+        src/vehiclesimulator.h
+        src/vehiclesimulator.cpp
     RESOURCES
         assets/music/audioknap-industrial-516087.mp3
         assets/music/mondamusic-synthwave-572999.mp3
@@ -80,7 +80,7 @@ set_target_properties(appev_simulator PROPERTIES
     WIN32_EXECUTABLE TRUE
 )
 
-target_include_directories(appev_simulator PRIVATE backend)
+target_include_directories(appev_simulator PRIVATE src)
 
 target_link_libraries(appev_simulator
     PRIVATE Qt6::Quick
