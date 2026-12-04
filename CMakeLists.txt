@@ -11,6 +11,7 @@ find_package(Qt6 REQUIRED COMPONENTS
     Positioning
     Location
     Multimedia
+    ShaderTools
 )
 
 qt_standard_project_setup(REQUIRES 6.12)
@@ -73,6 +74,13 @@ qt_add_qml_module(appev_simulator
         assets/car/meshes/tesla_012_mesh.mesh
         assets/car/meshes/tesla_013_mesh.mesh
         assets/car/meshes/tyres_mesh.mesh
+)
+
+qt_add_shaders(appev_simulator map_shaders
+    PREFIX "/shaders"
+    BASE shaders
+    FILES
+        shaders/dark_map.frag
 )
 
 set_target_properties(appev_simulator PROPERTIES
